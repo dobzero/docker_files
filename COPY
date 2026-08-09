@@ -1,0 +1,5 @@
+docker cp 8a1104d645d5:/romfs_dbg/romfs_dbg.elf romfs_dbg/romfs_dbg.elf
+docker cp 8a1104d645d5:/romfs_dbg/romfs_dbg.nacp romfs_dbg/romfs_dbg.nacp
+docker cp 8a1104d645d5:/opt/devkitpro/libnx/default_icon.jpg romfs_dbg/default_icon.jpg
+docker cp 8a1104d645d5:/romfs_dbg/romfs romfs_dbg/romfs
+docker cp 8a1104d645d5:/romfs_dbg/romfs_dbg.nro romfs_dbg.nro
